@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="container">
+        <header class="header">
+            <h1>Password Generator</h1>
+            <p class="subtitle">Enter your name and choose a strength to generate a password</p>
+        </header>
+
+        <section class="card">
+            <label for="username" class="label">Your name</label>
+            <input id="username" class="input" type="text" placeholder="Type your name here" />
+
+            <div class="controls">
+                <button id="weakBtn" class="btn btn-weak">Weak</button>
+                <button id="mediumBtn" class="btn btn-medium">Medium</button>
+                <button id="hardBtn" class="btn btn-hard">Strong</button>
+            </div>
+
+            <div class="output">
+                <div class="output-row">
+                    <span class="output-label">Generated for:</span>
+                    <span id="outputName" class="output-value">—</span>
+                </div>
+                <div class="output-row password-row">
+                    <span class="output-label">Password:</span>
+                    <div class="password-container">
+                        <span id="passwordOutput" class="output-value password-box">—</span>
+                        <button id="copyBtn" class="copy-btn">Copy</button>
+                    </div>
+                </div>
+                <div class="output-row">
+                    <span class="output-label">Strength:</span>
+                    <span id="strength" class="output-value strength-pill">—</span>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <small>Made with ❤️ by Thunder⚡</small>
+        </footer>
+    </main>
+
+
+    <script src="passwordgenerator.js"></script>
+</body>
+
+</html>
